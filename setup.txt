@@ -1,0 +1,1 @@
+pip install scikit-learn torch pandas pillow transformers hf_transfer qwen-vl-utils accelerate protobuf sentencepiece diffusers
